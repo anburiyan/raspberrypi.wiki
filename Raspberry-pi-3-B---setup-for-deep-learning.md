@@ -15,6 +15,7 @@ Now you can change the configuration by simply execute the below command
 ~ $ sudo raspi-config
 Make some required changes
 
+[[/images/raspi-config.png|Raspi-config]]
 
 Done!!
 
