@@ -35,6 +35,10 @@ I installed it and now able to import it 👍
 
 ## Keras installation
 Follow the link http://www.instructables.com/id/Installing-Keras-on-Raspberry-Pi-3/ to install pre-requisites package in order to install keras with NO error for python 3+. Here I installed tensorflow instead theano. Install backend as your wish.
+Make sure you ran the below commands
+~ $ sudo pip install cython
+~ $ sudo apt-get install libhdf5-dev
+~ $ sudo pip install h5py
 
 ## Tensorflow installation
 Raspian official site is not yet provided python 3+ supporting tensforflow package. So, you can install tensorflow 1.8 version binary file (tensorflow-1.8.0-cp35-none-linux_armv7l.whl) from the link https://github.com/lhelontra/tensorflow-on-arm/releases. *if you install earlier version of tensorflow 0.10 (as of now raspian providng default), then will get keras + tensorflow incompatibility issue*
