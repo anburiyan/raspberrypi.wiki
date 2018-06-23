@@ -30,7 +30,7 @@ As mentioned in the link, it took long time than my patience at first time. At e
 But, this time I cloned the latest both opencv and opencv_contrib from the link https://github.com/opencv instead he mentioned earlier version and I used my mobile SSH app to build the opencv instead my computer since the build will have long time. So, thought of power saving I used the mobile SSH :). I connected mobile and the raspi board all in my home network. I ran the build before go to bed and when I saw in morning it was built successfully.
 
 Make sure the cmake build config details as shown below or installed version of your python
-[[https://github.com/anburiyan/raspberrypi/blob/master/images/cmake-build-config.jpeg|cmake-config]]
+![cmake-config](https://github.com/anburiyan/raspberrypi/blob/master/images/cmake-build-config.jpeg)
 
 I installed it and now able to import it 👍 
 
