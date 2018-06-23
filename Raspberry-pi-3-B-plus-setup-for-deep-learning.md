@@ -1,5 +1,6 @@
 I am sharing my experience which are faced during raspberry pi setup for deep learning. 
-In this post will see how to setup a raspi to run deep learning model
+
+Kindly bare with my English:)
 
 ## Raspi board setup with raspian stretch lite OS
 https://www.youtube.com/watch?v=5t7Tbm0hAg8
