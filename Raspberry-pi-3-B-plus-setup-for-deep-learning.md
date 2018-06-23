@@ -36,6 +36,7 @@ I installed it and now able to import it 👍
 ## Keras installation
 Follow the link http://www.instructables.com/id/Installing-Keras-on-Raspberry-Pi-3/ to install pre-requisites package in order to install keras with NO error for python 3+. Here I installed tensorflow instead theano. Install backend as your wish.
 Make sure you ran the below commands
+
 ~ $ sudo pip install cython
 ~ $ sudo apt-get install libhdf5-dev
 ~ $ sudo pip install h5py
