@@ -1,1 +1,0 @@
-I am sharing my experience which are faced during raspberry pi setup for deep learning. 
