@@ -15,11 +15,11 @@ Now you can change the configuration by simply execute the below command
 ~ $ sudo raspi-config
 Make some required changes
 
-[[/images/raspi-config.png|Raspi-config]]
+[[https://github.com/anburiyan/raspberrypi/blob/master/images/raspi-config.png|Raspi-config]]
 
 Done!!
 
-Now set up environment to run deep learning model
+Now set up environment for run a deep learning model
 
 ## Opencv installation
 Kindly have look at this link https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/ which explained well about the opencv installation
@@ -27,6 +27,27 @@ As mentioned in the link, it took long time than my patience at first time. At e
  
 But, this time I cloned the latest both opencv and opencv_contrib from the link https://github.com/opencv instead he mentioned earlier version and I used my mobile SSH app to build the opencv instead my computer since the build will have long time. So, thought of power saving I used the mobile SSH :). I connected mobile and the raspi board all in my home network. I ran the build before go to bed and when I saw in morning it was built successfully.
 
+Make sure the cmake build config details as shown below or installed version of your python
+[[https://github.com/anburiyan/raspberrypi/blob/master/images/cmake-build-config.jpeg|cmake-config]]
+
 I installed it and now able to import it 👍 
 
+## Keras installation
+Follow the link http://www.instructables.com/id/Installing-Keras-on-Raspberry-Pi-3/ to install pre-requisites package in order to install keras with NO error for python 3+. Here I installed tensorflow instead theano. Install backend as your wish.
 
+## Tensorflow installation
+Raspian official site is not yet provided python 3+ supporting tensforflow package. So, you can install tensorflow 1.8 version binary file (tensorflow-1.8.0-cp35-none-linux_armv7l.whl) from the link https://github.com/lhelontra/tensorflow-on-arm/releases. *if you install earlier version of tensorflow 0.10 (as of now raspian providng default), then will get keras + tensorflow incompatibility issue*
+
+~ $ sudo pip install [download whl file]
+
+All done!!
+
+Now we are ready to run a deep learning model. I took squeezenet since it has < 0.5MB model size. So, we can run the model with limited processor speed like raspi.
+
+# More about SqueezeNet..
+SqueezeNet was first introduced by Iandola et al. in their 2016 paper, [SqueezeNet: AlexNet-level accuracy with 50x few parameters and <0.5MB model size](https://github.com/DeepScale/SqueezeNet).
+
+
+
+
+ 
