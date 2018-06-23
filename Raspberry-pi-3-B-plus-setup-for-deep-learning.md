@@ -13,9 +13,10 @@ Copy the ip address
 Login to the ip address via putty
 Use the default credential for raspi as mentioned in the official site https://www.raspberrypi.org/documentation/linux/usage/users.md
 Now you can change the configuration by simply execute the below command
-~ $ sudo raspi-config
-Make some required changes
 
+~ $ sudo raspi-config
+
+Make some required changes
 [[https://github.com/anburiyan/raspberrypi/blob/master/images/raspi-config.png|Raspi-config]]
 
 Done!!
@@ -39,7 +40,7 @@ Make sure you ran the below commands
 
 ~ $ sudo pip install cython
 ~ $ sudo apt-get install libhdf5-dev
-~ $ sudo pip install h5py
+~ $ sudo pip install h5py 
 
 ## Tensorflow installation
 Raspian official site is not yet provided python 3+ supporting tensforflow package. So, you can install tensorflow 1.8 version binary file (tensorflow-1.8.0-cp35-none-linux_armv7l.whl) from the link https://github.com/lhelontra/tensorflow-on-arm/releases. *if you install earlier version of tensorflow 0.10 (as of now raspian providng default), then will get keras + tensorflow incompatibility issue*
