@@ -24,6 +24,9 @@ Make some required changes
 
 Done!!
 
+# Install Miniconda
+https://qiita.com/jpena930/items/eac02cb4e635bfba83d8
+
 Now set up environment for run a deep learning model
 
 ## Opencv installation
