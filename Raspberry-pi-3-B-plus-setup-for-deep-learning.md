@@ -13,7 +13,10 @@ Copy the ip address
 Login to the ip address via putty
 Use the default credential for raspi as mentioned in the official site https://www.raspberrypi.org/documentation/linux/usage/users.md
 Now you can change the configuration by simply execute the below command
-
+create ssh file
+```
+C:\> echo >>shh
+```
 ~ $ sudo raspi-config
 
 Make some required changes
