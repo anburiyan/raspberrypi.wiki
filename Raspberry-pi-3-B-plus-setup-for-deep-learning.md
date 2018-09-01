@@ -22,6 +22,15 @@ C:\> echo >>shh
 Make some required changes
 [[https://github.com/anburiyan/raspberrypi/blob/master/images/raspi-config.png|Raspi-config]]
 
+To resolve opencv cannot open shared object file, install below packages
+```
+sudo apt-get install libatlas-base-dev
+sudo apt-get install libjasper-dev
+sudo apt-get install libqtgui4
+sudo apt-get install python3-pyqt5
+sudo apt install libqt4-test 
+sudo apt install libwebp-dev
+```
 Done!!
 
 # Install Miniconda
